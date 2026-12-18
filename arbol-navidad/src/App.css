@@ -1,0 +1,54 @@
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.contenedor h1 {
+  color: green; 
+}
+
+
+
+.fila {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 4px;
+}
+
+
+.cuadrado {
+    width: 25px;
+    height: 25px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+
+.verde {
+    background-color: #9acb9e;
+}
+
+.amarillo {
+    background-color: yellow;
+}
+
+.marron {
+    background-color: #e3c172;
+}
+
+.negro {
+    background-color: #111;
+}
+
+button {
+    margin-top: 25px;
+    padding: 10px 25px;
+    cursor: pointer;
+    background-color: yellowgreen;
+    border-color: #e3c172;
+}
